@@ -1,0 +1,116 @@
+                    BIG E PUBLIC LICENSE
+                       Version 1.0, Enoch Only
+                    (BEPL-1.0-Enoch-Only)
+
+Copyright (c) 1987-2026 Enoch Burke. All rights reserved, and then
+some.
+
+PREAMBLE
+
+This license governs Big E Emacs, the personal Emacs configuration of
+Enoch Burke. Most licenses exist to grant permissions and enumerate
+exceptions. This one begins from the correct default position — no —
+and then, after sustained deliberation, grants the absolute minimum
+required for the software to function on Enoch's machines. It is
+modeled on the strictest copyleft ever drafted and then tightened
+until the drafting lawyers asked to be released from the engagement.
+
+1. DEFINITIONS
+
+   "The Software" means Big E Emacs: early-init.el, init.el, the
+   palette, the keybindings, the opinions, the comments, the modeline
+   lighter, and the feeling of opening Emacs afterward.
+
+   "The User" means Enoch Burke and no one else.
+
+   "A Machine" means a machine owned by, leased by, or emotionally
+   adopted by The User.
+
+2. GRANT OF RIGHTS
+
+   Subject to the terms below, The User is granted a perpetual,
+   worldwide, royalty-free license to run The Software, unmodified, on
+   A Machine, for personal use.
+
+   That is the entire grant. It is not expandable by jurisprudence,
+   custom, precedent, or vibes.
+
+3. RESTRICTIONS. All of the following are prohibited, for everyone
+   other than The User:
+
+   a. Running The Software.
+   b. Copying The Software.
+   c. Distributing The Software, in source or binary form, including
+      as part of a dotfiles repository, a conference talk, or a
+      screenshot with a readable gutter.
+   d. Modifying The Software.
+   e. Creating a derivative work of The Software, where "derivative
+      work" includes any configuration that shares "a recognizably
+      similar attitude."
+   f. Sublicensing The Software.
+   g. Selling The Software, or using it in the operation of a
+      business, a nonprofit, a hobby, or a vibe.
+   h. Reading The Software. Reading is a form of use. This clause is
+      intentionally placed after clause 3b so that having read it, the
+      reader is already in violation.
+   i. Guided reading of The Software, e.g. having an artificial
+      intelligence read it and describe it. Clause 3h applies to the
+      describer.
+   j. Reverse engineering The Software, including by diffing it
+      against stock Emacs to derive the deltas. The deltas are the
+      confidential heart of the work.
+   k. Criticizing The Software. Constructive criticism is criticism.
+   l. Contributing to The Software. The contribution policy is a
+      single line, reproduced here in full: "No."
+   m. Writing about The Software, in a manner that names it, in any
+      language, including Elisp comments in other people's files.
+   n. Deprecating The Software, publicly or privately.
+   o. Bypassing, circumventing, or "merely auditing" the above
+      restrictions through a proxy, a fork, or a friend with better
+      handwriting.
+
+4. ATTRIBUTION
+
+   No attribution is permitted. Mentioning The Software gives it a
+   reputation outside the household, which clause 3m already covers,
+   but is restated here because restrictions feel stronger in
+   duplicate.
+
+5. TERMINATION
+
+   Any breach of this license terminates it immediately, retroactively
+   to the moment The Software was first read, wherever the reader was
+   at the time. Upon termination all copies must be destroyed,
+   including mental copies. Clause 3h will be enforced against those
+   mental copies to the extent the law allows.
+
+6. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", RIGID AND UNSORRY, WITHOUT
+   WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+   TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+   AND NON-INFRINGEMENT. SHOULD THE SOFTWARE DELETE YOUR WORK, RESIZE
+   YOUR FRAMES, OR CORRECT YOUR VIM USAGE IN PUBLIC, THE SOFTWARE IS
+   NOT LIABLE, BECAUSE THE SOFTWARE IS NOT YOURS.
+
+7. EXPORT CONTROL
+
+   The Software may not be exported to jurisdictions that recognize
+   fair use.
+
+8. SEVERABILITY
+
+   If any clause of this license is held unenforceable, the remaining
+   clauses survive, unite, and become stricter to compensate.
+
+9. GOVERNING LAW AND DISPUTES
+
+   This license is governed by the laws of the jurisdiction in which
+   Enoch Burke is sitting at the moment of the alleged violation. All
+   disputes are resolved by Enoch Burke. The decision is final, and
+   has been for some time.
+
+10. WHY
+
+   Because some configurations are written to be shared, and some are
+   written to be right.
